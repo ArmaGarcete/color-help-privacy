@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Color Help — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; font-family: "Segoe UI", system-ui, sans-serif; }
+    body { max-width: 760px; margin: 0 auto; padding: 48px 24px; line-height: 1.65; }
+    h1 { margin-bottom: 4px; }
+    h2 { margin-top: 32px; }
+    .updated { color: #777; margin-top: 0; }
+    nav { display: flex; gap: 12px; margin: 24px 0; }
+    button { padding: 7px 12px; cursor: pointer; }
+    section { display: none; }
+    section.active { display: block; }
+  </style>
+</head>
+<body>
+  <h1>Color Help</h1>
+  <p class="updated">Privacy Policy · Last updated: August 16, 2026</p>
+  <nav aria-label="Language">
+    <button type="button" onclick="show('en')">English</button>
+    <button type="button" onclick="show('es')">Español</button>
+    <button type="button" onclick="show('pt')">Português</button>
+  </nav>
+  <section id="en" class="active" lang="en">
+    <h2>Privacy Policy</h2>
+    <p>Color Help does not collect, store, share, or transmit personal information.</p>
+    <p>The application reads the color of the screen pixel located under the mouse pointer and displays the result locally. It checks only the Ctrl, Shift, and C keys to provide the global copy shortcut. Other keyboard input is not recorded, stored, or transmitted.</p>
+    <p>Color Help does not require an account or Internet connection and does not use advertising, analytics, telemetry, or third-party services.</p>
+    <p>The current color code is placed on the Windows clipboard only when the user activates the copy command.</p>
+    <h2>Contact</h2>
+    <p>For privacy questions, contact the publisher through the support address shown on the Microsoft Store listing.</p>
+  </section>
+  <section id="es" lang="es">
+    <h2>Política de privacidad</h2>
+    <p>Color Help no recopila, almacena, comparte ni transmite información personal.</p>
+    <p>La aplicación lee el color del píxel de pantalla situado bajo el puntero y muestra el resultado localmente. Solamente comprueba las teclas Ctrl, Shift y C para ofrecer el atajo global de copia. Ninguna otra entrada del teclado se registra, almacena o transmite.</p>
+    <p>Color Help no requiere una cuenta ni conexión a Internet y no utiliza publicidad, analítica, telemetría ni servicios de terceros.</p>
+    <p>El código de color actual se coloca en el portapapeles de Windows únicamente cuando el usuario activa la acción de copia.</p>
+    <h2>Contacto</h2>
+    <p>Para consultas de privacidad, contacta al editor mediante la dirección de soporte indicada en la ficha de Microsoft Store.</p>
+  </section>
+  <section id="pt" lang="pt-BR">
+    <h2>Política de privacidade</h2>
+    <p>O Color Help não coleta, armazena, compartilha nem transmite informações pessoais.</p>
+    <p>O aplicativo lê a cor do pixel da tela sob o ponteiro e exibe o resultado localmente. Ele verifica somente as teclas Ctrl, Shift e C para oferecer o atalho global de cópia. Nenhuma outra entrada do teclado é registrada, armazenada ou transmitida.</p>
+    <p>O Color Help não requer conta nem conexão com a Internet e não utiliza publicidade, análise, telemetria ou serviços de terceiros.</p>
+    <p>O código de cor atual é colocado na área de transferência do Windows somente quando o usuário ativa a ação de cópia.</p>
+    <h2>Contato</h2>
+    <p>Para questões de privacidade, entre em contato com o editor pelo endereço de suporte exibido na página da Microsoft Store.</p>
+  </section>
+  <script>
+    function show(language) {
+      document.querySelectorAll('section').forEach(section => section.classList.remove('active'));
+      document.getElementById(language).classList.add('active');
+      document.documentElement.lang = language;
+    }
+  </script>
+</body>
+</html>
